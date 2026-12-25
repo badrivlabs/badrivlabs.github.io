@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Badriv Labs</title>
+<meta name="description" content="Abliterated open-weight models, published with benchmarks and a record of what changed.">
+<meta property="og:title" content="Badriv Labs">
+<meta property="og:description" content="Small cuts. Open weights.">
+<meta property="og:image" content="https://badrivlabs.github.io/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="avatar.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ffb21a;color:#16130c;font:400 1.125rem/1.55 "Instrument Sans",system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:32px 24px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header svg{width:48px;height:48px;display:block}
+nav{display:flex;gap:20px}
+a{color:inherit;font-weight:600;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #16130c;outline-offset:4px}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(3.2rem,12vw,8.5rem);line-height:.92;margin:14vh 0 32px}
+.lead{font-size:clamp(1.2rem,2.4vw,1.5rem);line-height:1.4;max-width:34em;margin:0}
+section{border-top:3px solid #16130c;margin-top:12vh;padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:24px}
+h2{font-size:1.75rem;line-height:1.1;margin:0}
+ul{margin:0;padding:0;list-style:none}
+li{padding:0 0 16px;max-width:36em}
+section p{margin:0;max-width:36em}
+@media(max-width:640px){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 100 100" role="img" aria-label="Badriv Labs"><mask id="m"><rect width="100" height="100" fill="#fff"/><rect x="-80" y="-5.5" width="160" height="11" transform="translate(56 60) rotate(-45)"/></mask><path mask="url(#m)" fill="#16130c" d="M16 6H39V32.1A33 33 0 1 1 55 94H16Z"/></svg>
+<nav><a href="https://huggingface.co/badrivlabs">Hugging Face</a><a href="https://github.com/badrivlabs">GitHub</a></nav>
+</header>
+<h1>Small cuts. Open weights.</h1>
+<p class="lead">Badriv Labs edits open-weight models so they stop refusing reasonable questions. We remove the direction that drives refusals and leave the rest of the model alone.</p>
+<section><h2>What each release will include</h2>
+<ul>
+<li><strong>Before and after.</strong> Refusals, false refusals, reasoning and code, measured against the base model.</li>
+<li><strong>What changed.</strong> The layers we edited, and how far the output moved from the original.</li>
+<li><strong>Proof.</strong> Settings and checksums, so you can repeat the result yourself.</li>
+</ul></section>
+<section><h2>Where we are</h2><p>Just getting started. The first model will be posted on <a href="https://huggingface.co/badrivlabs">Hugging Face</a>.</p></section>
+</main>
+</body>
+</html>
