@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Badriv Labs</title>
-<meta name="description" content="Abliterated open-weight models, published with benchmarks and a record of what changed.">
+<meta name="description" content="Nothing between you and the work. Open AI models for research, security and creative work.">
 <meta property="og:title" content="Badriv Labs">
-<meta property="og:description" content="Small cuts. Open weights.">
+<meta property="og:description" content="Nothing between you and the work. Open AI models for research, security and creative work.">
 <meta property="og:image" content="https://badrivlabs.github.io/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="avatar.png">
@@ -21,13 +21,18 @@ nav{display:flex;gap:20px}
 a{color:inherit;font-weight:600;text-underline-offset:.2em}
 a:focus-visible{outline:3px solid #16130c;outline-offset:4px}
 h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(3.2rem,12vw,8.5rem);line-height:.92;margin:14vh 0 32px}
+h1{font-size:clamp(3rem,10vw,7.25rem);line-height:.92;margin:14vh 0 32px}
 .lead{font-size:clamp(1.2rem,2.4vw,1.5rem);line-height:1.4;max-width:34em;margin:0}
-section{border-top:3px solid #16130c;margin-top:12vh;padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:24px}
+section{border-top:3px solid #16130c;margin-top:64px;padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:24px}
 h2{font-size:1.75rem;line-height:1.1;margin:0}
 ul{margin:0;padding:0;list-style:none}
 li{padding:0 0 16px;max-width:36em}
-section p{margin:0;max-width:36em}
+section p{margin:0 0 16px;max-width:36em}
+.cta{display:inline-block;background:#16130c;color:#ffb21a;padding:14px 22px;text-decoration:none;margin-top:8px}
+.story{margin-top:72px;font:700 clamp(1.6rem,4.2vw,2.75rem)/1.2 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+.story p{margin:0 0 .3em}
+.story .no{display:inline-block;background:#16130c;color:#ffb21a;padding:.35em .6em;margin-top:.5em}
+footer{border-top:3px solid #16130c;margin-top:64px;padding-top:24px;font-size:1rem}
 @media(max-width:640px){section{grid-template-columns:1fr}}
 </style>
 </head>
@@ -35,17 +40,31 @@ section p{margin:0;max-width:36em}
 <main>
 <header>
 <svg viewBox="0 0 100 100" role="img" aria-label="Badriv Labs"><mask id="m"><rect width="100" height="100" fill="#fff"/><rect x="-80" y="-5.5" width="160" height="11" transform="translate(56 60) rotate(-45)"/></mask><path mask="url(#m)" fill="#16130c" d="M16 6H39V32.1A33 33 0 1 1 55 94H16Z"/></svg>
-<nav><a href="https://huggingface.co/badrivlabs">Hugging Face</a><a href="https://github.com/badrivlabs">GitHub</a></nav>
+<nav><a href="https://x.com/badrivlabs">X</a><a href="https://huggingface.co/badrivlabs">Hugging Face</a><a href="https://github.com/badrivlabs">GitHub</a></nav>
 </header>
-<h1>Small cuts. Open weights.</h1>
-<p class="lead">Badriv Labs edits open-weight models so they stop refusing reasonable questions. We remove the direction that drives refusals and leave the rest of the model alone.</p>
-<section><h2>What each release will include</h2>
+<h1>Nothing between you and the work.</h1>
+<p class="lead">Badriv Labs is an independent research lab. We work on open AI models for research, security and creative work, free from needless refusals.</p>
+<div class="story">
+<p>A security researcher studies an attack.</p>
+<p>A novelist writes a murder.</p>
+<p>A historian reads propaganda.</p>
+<p class="no">&ldquo;I can&rsquo;t help with that.&rdquo;</p>
+</div>
+<section><h2>Why we started</h2>
+<div><p>That&rsquo;s serious work, and all three can get the same reply from AI. The model reacts to a scary word and misses the person trying to do their job.</p>
+<p>We think a good tool should help you do the work.</p></div></section>
+<section><h2>What we work on</h2>
 <ul>
-<li><strong>Before and after.</strong> Refusals, false refusals, reasoning and code, measured against the base model.</li>
-<li><strong>What changed.</strong> The layers we edited, and how far the output moved from the original.</li>
-<li><strong>Proof.</strong> Settings and checksums, so you can repeat the result yourself.</li>
+<li><strong>Open models.</strong> Download them, run them on your own hardware and build on them.</li>
+<li><strong>Model behavior.</strong> We study why AI refuses work it should help with, and how to fix it.</li>
+<li><strong>Honest testing.</strong> With every model, we&rsquo;ll publish what got better and what got worse.</li>
 </ul></section>
-<section><h2>Where we are</h2><p>Just getting started. The first model will be posted on <a href="https://huggingface.co/badrivlabs">Hugging Face</a>.</p></section>
+<section><h2>Where we&rsquo;re going</h2>
+<div><p>We want open AI to be as dependable as any good tool, and to belong to the people who use it.</p></div></section>
+<section><h2>Work with us</h2>
+<div><p>We&rsquo;re new, and our first model isn&rsquo;t out yet. Tell us where AI gets in the way of your work, and help us decide what to fix first.</p>
+<p><a class="cta" href="https://x.com/badrivlabs">Talk to us on X</a></p></div></section>
+<footer>Made for lawful work. You&rsquo;re responsible for how you use our models, and each one keeps its original license.</footer>
 </main>
 </body>
 </html>
